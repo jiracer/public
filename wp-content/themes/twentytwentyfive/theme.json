@@ -1,0 +1,90 @@
+{
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#27477d",
+          "name": "Primární modrá"
+        },
+        {
+          "slug": "secondary",
+          "color": "#ce9d5b",
+          "name": "Teplá sluneční žlutá"
+        },
+        {
+          "slug": "accent",
+          "color": "#07ccec",
+          "name": "Svěží světle modrá"
+        },
+        {
+          "slug": "foreground",
+          "color": "#444444",
+          "name": "Tmavě šedý text"
+        },
+        {
+          "slug": "gray",
+          "color": "#888c92",
+          "name": "Střední šedá"
+        },
+        {
+          "slug": "gray-light",
+          "color": "#f3f6f7",
+          "name": "Světlá šedá"
+        },
+        {
+          "slug": "background",
+          "color": "#ffffff",
+          "name": "Bílá"
+        },
+        {
+          "slug": "background-warm",
+          "color": "#f0e5d3",
+          "name": "Jemné žluté pozadí"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Quicksand\", sans-serif",
+          "name": "Quicksand (Nadpisy)",
+          "slug": "quicksand"
+        },
+        {
+          "fontFamily": "\"Roboto\", sans-serif",
+          "name": "Roboto (Text)",
+          "slug": "roboto"
+        },
+        {
+          "fontFamily": "\"Roboto Slab\", serif",
+          "name": "Roboto Slab (Doplňkový)",
+          "slug": "roboto-slab"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "0.95rem",
+          "slug": "small",
+          "name": "Malé"
+        },
+        {
+          "size": "1rem",
+          "slug": "medium",
+          "name": "Normální"
+        },
+        {
+          "size": "1.25rem",
+          "slug": "large",
+          "name": "Velké"
+        },
+        {
+          "size": "2.4rem",
+          "slug": "x-large",
+          "name": "Nadpis"
+        }
+      ]
+    }
+  }
+}
